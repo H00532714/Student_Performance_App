@@ -1,0 +1,417 @@
+{
+  "classes": [
+    "Poor",
+    "Average",
+    "Good",
+    "Excellent"
+  ],
+  "fields": {
+    "Internet_Access": {
+      "type": "category",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "Stress_Level": {
+      "type": "category",
+      "options": [
+        "High",
+        "Low",
+        "Medium"
+      ]
+    },
+    "Tutoring": {
+      "type": "category",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "Attendance_Rate": {
+      "type": "real",
+      "min": 45.0,
+      "max": 100.0
+    },
+    "Study_Hours_Per_Week": {
+      "type": "real",
+      "min": 0.0,
+      "max": 32.01
+    },
+    "Homework_Completion_Rate": {
+      "type": "real",
+      "min": 10.0,
+      "max": 100.0
+    },
+    "Student_ID": {
+      "type": "integer",
+      "min": 100001.0,
+      "max": 110200.0
+    },
+    "Age": {
+      "type": "integer",
+      "min": 14.0,
+      "max": 18.0
+    },
+    "Gender": {
+      "type": "category",
+      "options": [
+        "Female",
+        "Male"
+      ]
+    },
+    "Grade_Level": {
+      "type": "category",
+      "options": [
+        "Grade 10",
+        "Grade 11",
+        "Grade 12",
+        "Grade 9"
+      ]
+    },
+    "School_Type": {
+      "type": "category",
+      "options": [
+        "Charter",
+        "Private",
+        "Public"
+      ]
+    },
+    "Previous_GPA": {
+      "type": "real",
+      "min": 0.5,
+      "max": 4.0
+    },
+    "Current_GPA": {
+      "type": "real",
+      "min": 0.54,
+      "max": 4.0
+    },
+    "Math_Score": {
+      "type": "integer",
+      "min": 21.0,
+      "max": 100.0
+    },
+    "Science_Score": {
+      "type": "integer",
+      "min": 23.0,
+      "max": 100.0
+    },
+    "English_Score": {
+      "type": "integer",
+      "min": 20.0,
+      "max": 100.0
+    },
+    "Computer_Score": {
+      "type": "integer",
+      "min": 20.0,
+      "max": 100.0
+    },
+    "Participation_Score": {
+      "type": "integer",
+      "min": 11.0,
+      "max": 100.0
+    },
+    "Parent_Education": {
+      "type": "category",
+      "options": [
+        "Bachelor",
+        "High School",
+        "Master",
+        "PhD"
+      ]
+    },
+    "Family_Income_Level": {
+      "type": "category",
+      "options": [
+        "High",
+        "Low",
+        "Middle"
+      ]
+    },
+    "Device_Availability": {
+      "type": "category",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "Extracurricular_Activities": {
+      "type": "integer",
+      "min": 0.0,
+      "max": 5.0
+    },
+    "Sleep_Hours": {
+      "type": "real",
+      "min": 3.5,
+      "max": 10.0
+    },
+    "Physical_Activity_Hours": {
+      "type": "real",
+      "min": 0.0,
+      "max": 11.62
+    },
+    "Screen_Time_Hours": {
+      "type": "real",
+      "min": 0.5,
+      "max": 12.0
+    },
+    "Absences": {
+      "type": "integer",
+      "min": 0.0,
+      "max": 19.0
+    },
+    "Motivation_Level": {
+      "type": "category",
+      "options": [
+        "High",
+        "Low",
+        "Medium"
+      ]
+    },
+    "Learning_Disability": {
+      "type": "category",
+      "options": [
+        "No",
+        "Yes"
+      ]
+    },
+    "Final_Exam_Score": {
+      "type": "integer",
+      "min": 29.0,
+      "max": 100.0
+    }
+  },
+  "samples": {
+    "Sample 1": {
+      "Internet_Access": "Yes",
+      "Stress_Level": "High",
+      "Tutoring": "Yes",
+      "Attendance_Rate": 65.4,
+      "Study_Hours_Per_Week": 5.08,
+      "Homework_Completion_Rate": 50.35,
+      "Student_ID": 105100,
+      "Age": 14,
+      "Gender": "Male",
+      "Grade_Level": "Grade 11",
+      "School_Type": "Public",
+      "Previous_GPA": 2.69,
+      "Current_GPA": 1.38,
+      "Math_Score": 55,
+      "Science_Score": 46,
+      "English_Score": 49,
+      "Computer_Score": 51,
+      "Participation_Score": 54,
+      "Parent_Education": "High School",
+      "Family_Income_Level": "Low",
+      "Device_Availability": "Yes",
+      "Extracurricular_Activities": 0,
+      "Sleep_Hours": 6.98,
+      "Physical_Activity_Hours": 3.3,
+      "Screen_Time_Hours": 4.51,
+      "Absences": 14,
+      "Motivation_Level": "Low",
+      "Learning_Disability": "No",
+      "Final_Exam_Score": 45
+    },
+    "Sample 2": {
+      "Internet_Access": "Yes",
+      "Stress_Level": "High",
+      "Tutoring": "Yes",
+      "Attendance_Rate": 74.04,
+      "Study_Hours_Per_Week": 9.39,
+      "Homework_Completion_Rate": 84.27,
+      "Student_ID": 105101,
+      "Age": 14,
+      "Gender": "Female",
+      "Grade_Level": "Grade 11",
+      "School_Type": "Charter",
+      "Previous_GPA": 2.75,
+      "Current_GPA": 2.7,
+      "Math_Score": 75,
+      "Science_Score": 56,
+      "English_Score": 67,
+      "Computer_Score": 53,
+      "Participation_Score": 60,
+      "Parent_Education": "Bachelor",
+      "Family_Income_Level": "Middle",
+      "Device_Availability": "Yes",
+      "Extracurricular_Activities": 0,
+      "Sleep_Hours": 6.16,
+      "Physical_Activity_Hours": 3.99,
+      "Screen_Time_Hours": 5.65,
+      "Absences": 7,
+      "Motivation_Level": "Low",
+      "Learning_Disability": "No",
+      "Final_Exam_Score": 65
+    },
+    "Sample 3": {
+      "Internet_Access": "Yes",
+      "Stress_Level": "High",
+      "Tutoring": "Yes",
+      "Attendance_Rate": 92.83,
+      "Study_Hours_Per_Week": 6.24,
+      "Homework_Completion_Rate": 76.35,
+      "Student_ID": 105102,
+      "Age": 16,
+      "Gender": "Male",
+      "Grade_Level": "Grade 10",
+      "School_Type": "Public",
+      "Previous_GPA": 3.13,
+      "Current_GPA": 3.31,
+      "Math_Score": 87,
+      "Science_Score": 78,
+      "English_Score": 84,
+      "Computer_Score": 100,
+      "Participation_Score": 45,
+      "Parent_Education": "Bachelor",
+      "Family_Income_Level": "Low",
+      "Device_Availability": "Yes",
+      "Extracurricular_Activities": 3,
+      "Sleep_Hours": 6.59,
+      "Physical_Activity_Hours": 5.18,
+      "Screen_Time_Hours": 3.12,
+      "Absences": 3,
+      "Motivation_Level": "Medium",
+      "Learning_Disability": "Yes",
+      "Final_Exam_Score": 84
+    },
+    "Sample 4": {
+      "Internet_Access": "Yes",
+      "Stress_Level": "Medium",
+      "Tutoring": "No",
+      "Attendance_Rate": 89.69,
+      "Study_Hours_Per_Week": 11.78,
+      "Homework_Completion_Rate": 60.78,
+      "Student_ID": 105103,
+      "Age": 17,
+      "Gender": "Male",
+      "Grade_Level": "Grade 12",
+      "School_Type": "Public",
+      "Previous_GPA": 2.73,
+      "Current_GPA": 3.62,
+      "Math_Score": 87,
+      "Science_Score": 84,
+      "English_Score": 82,
+      "Computer_Score": 86,
+      "Participation_Score": 87,
+      "Parent_Education": "Bachelor",
+      "Family_Income_Level": "High",
+      "Device_Availability": "Yes",
+      "Extracurricular_Activities": 0,
+      "Sleep_Hours": 7.55,
+      "Physical_Activity_Hours": 5.67,
+      "Screen_Time_Hours": 8.98,
+      "Absences": 4,
+      "Motivation_Level": "Medium",
+      "Learning_Disability": "No",
+      "Final_Exam_Score": 90
+    }
+  },
+  "validation": {
+    "Random Forest": [
+      [
+        14,
+        23,
+        0,
+        0
+      ],
+      [
+        0,
+        1452,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        4529,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        4176
+      ]
+    ],
+    "Decision Tree": [
+      [
+        37,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1457,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4529,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4177
+      ]
+    ],
+    "Naive Bayes": [
+      [
+        36,
+        1,
+        0,
+        0
+      ],
+      [
+        48,
+        1335,
+        74,
+        0
+      ],
+      [
+        0,
+        231,
+        4067,
+        231
+      ],
+      [
+        0,
+        0,
+        312,
+        3865
+      ]
+    ],
+    "k-NN": [
+      [
+        0,
+        37,
+        0,
+        0
+      ],
+      [
+        0,
+        794,
+        663,
+        0
+      ],
+      [
+        0,
+        174,
+        3688,
+        667
+      ],
+      [
+        0,
+        0,
+        673,
+        3504
+      ]
+    ]
+  }
+}
